@@ -34,14 +34,7 @@ SELECT * FROM table_name;
 - `*` represents all columns.
 - Can retrieve selected columns.
 
-### Practical Implementation
-
-<!-- Insert screenshot here -->
-
-![SELECT](images/select.png)
-
 ---
-
 ## 3. FROM Clause
 
 ### Definition
@@ -58,14 +51,7 @@ FROM table_name;
 - Specifies where SQL retrieves data from.
 - Used with SELECT.
 
-### Practical Implementation
-
-<!-- Insert screenshot here -->
-
-![FROM](images/from.png)
-
 ---
-
 ## 4. WHERE Clause
 
 ### Definition
@@ -83,14 +69,7 @@ WHERE condition;
 - Uses conditions.
 - Supports comparison and logical operators.
 
-### Practical Implementation
-
-<!-- Insert screenshot here -->
-
-![WHERE](images/where.png)
-
 ---
-
 ## 5. ORDER BY Clause
 
 ### Definition
@@ -109,13 +88,6 @@ ORDER BY column_name ASC|DESC;
 - ASC is the default sorting order.
 - Sorts numerical and alphabetical data.
 
-### Practical Implementation
-
-<!-- Insert screenshot here -->
-
-![ORDER BY](images/order-by.png)
-
----
 
 ## 6. Multiple Column ORDER BY
 
@@ -133,12 +105,6 @@ ORDER BY column1 ASC, column2 DESC;
 - Sorts records using multiple columns.
 - First column has the highest priority.
 - Each column can have a different sorting order.
-
-### Practical Implementation
-
-<!-- Insert screenshot here -->
-
-![Multiple ORDER BY](images/multiple-order-by.png)
 
 ---
 
@@ -169,12 +135,6 @@ GROUP BY column_name;
 - Commonly used with aggregate functions.
 - Helps analyse grouped data.
 
-### Practical Implementation
-
-<!-- Insert screenshot here -->
-
-![GROUP BY](images/group-by.png)
-
 ---
 
 ## 8. HAVING Clause
@@ -203,12 +163,6 @@ HAVING condition;
 | Applied before GROUP BY. | Applied after GROUP BY. |
 | Cannot directly use aggregate functions in its condition. | Can use aggregate functions. |
 
-### Practical Implementation
-
-<!-- Insert screenshot here -->
-
-![HAVING](images/having.png)
-
 ---
 
 ## 9. DISTINCT Keyword
@@ -228,12 +182,6 @@ FROM table_name;
 - Can be used with multiple columns.
 - Does not delete records from the original table.
 
-### Practical Implementation
-
-<!-- Insert screenshot here -->
-
-![DISTINCT](images/distinct.png)
-
 ---
 
 ## 10. TOP Clause
@@ -252,12 +200,6 @@ FROM table_name;
 - Can retrieve a specific number of rows.
 - Supports percentage-based selection.
 - Can be combined with ORDER BY.
-
-### Practical Implementation
-
-<!-- Insert screenshot here -->
-
-![TOP](images/top.png)
 
 ---
 
@@ -288,12 +230,6 @@ ON table1.common_column = table2.common_column;
 - Combines information from multiple tables.
 - Uses related columns.
 - Helps retrieve connected information.
-
-### Practical Implementation
-
-<!-- Insert screenshot here -->
-
-![JOIN](images/join.png)
 
 ---
 
@@ -328,3 +264,126 @@ SQL logically processes query clauses in the following order:
 | 8 | TOP | Limits returned rows in SQL Server |
 
 ---
+
+### 14. PRACTICAL IMPLEMENTATION
+
+## SQL Tasks and Their Outputs
+
+### Task 1 and Task 2
+**Query Screenshot:**
+
+![Task 1 and Task 2](../Images_folder/Task1_and_Task2.png)
+
+**Output Screenshot:**
+
+![Task 1 and Task 2 Output](../Images_folder/Task1_and_Task2_output.png)
+
+---
+
+### Task 3
+**Query Screenshot:**
+
+![Task 3](../Images_folder/Task3.png)
+
+**Output Screenshot:**
+
+![Task 3 Output](../Images_folder/Task3_output.png)
+
+---
+
+### Task 4 and Task 5
+**Query Screenshot:**
+
+![Task 4 and Task 5](../Images_folder/Task4_and_Task5.png)
+
+**Output Screenshot:**
+
+![Task 4 and Task 5 Output](../Images_folder/Task4_and_Task5_output.png)
+
+---
+
+### Task 6 and Task 7
+**Query Screenshot:**
+
+![Task 6 and Task 7](../Images_folder/Task6_and_Task7.png)
+
+**Output Screenshot:**
+
+![Task 6 and Task 7 Output](../Images_folder/Task6_and_Task7_output.png)
+
+---
+
+### Task 8
+**Query Screenshot:**
+
+![Task 8](../Images_folder/Task8.png)
+
+**Output Screenshot:**
+
+![Task 8 Output](../Images_folder/Task8_output.png)
+
+---
+
+### Task 9
+**Query Screenshot:**
+
+![Task 9](../Images_folder/Task9.png)
+
+**Output Screenshot:**
+
+![Task 9 Output](../Images_folder/Task9_output.png)
+
+---
+
+### Task 10
+**Query Screenshot:**
+
+![Task 10](../Images_folder/Task10.png)
+
+**Output Screenshot:**
+
+![Task 10 Output](../Images_folder/Task10_output.png)
+
+---
+
+### Task 11
+**Query Screenshot:**
+
+![Task 11](../Images_folder/Task11.png)
+
+**Output Screenshot:**
+
+![Task 11 Output](../Images_folder/Task11_output.png)
+
+---
+
+### Task 12 and Task 13
+**Query Screenshot:**
+
+![Task 12 and Task 13](../Images_folder/Task12_and_Task13.png)
+
+**Output Screenshot:**
+
+![Task 12 and Task 13 Output](../Images_folder/Task12_and_Task13_output.png)
+
+---
+
+### Task 14 and Task 15
+**Query Screenshot:**
+
+![Task 14 and Task 15](../Images_folder/Task14_and_Task15.png)
+
+**Output Screenshot:**
+
+![Task 14 and Task 15 Output](../Images_folder/Task14_and_Task15_output.png)
+
+---
+
+### Task 16
+**Query Screenshot:**
+
+![Task 16](../Images_folder/Task16.png)
+
+**Output Screenshot:**
+
+![Task 16 Output](../Images_folder/Task16_output.png)
